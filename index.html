@@ -25,7 +25,7 @@
     .fluid-img { width:100% !important; max-width:600px !important; height:auto !important; }
     .mobile-pad { padding-left:42px !important; padding-right:42px !important; }
     .speaker-col { width:50%; }
-    @media screen and (max-width:620px) {
+    @media screen and (max-width:580px) {
       .email-container { width:100% !important; max-width:100% !important; }
       .mobile-pad { padding-left:22px !important; padding-right:22px !important; }
       .mobile-title { font-size:25px !important; line-height:30px !important; }
@@ -37,9 +37,10 @@
       .mobile-button { display:block !important; width:auto !important; }
       .mobile-button table { width:100% !important; }
       .speaker-photo { width:76px !important; height:76px !important; }
-      .footer-banner-cell, .footer-banner-table, .footer-left, .footer-right { height:auto !important; }
-      .footer-left { padding:28px 24px 10px !important; text-align:left !important; }
-      .footer-right { padding:0 24px 28px !important; text-align:left !important; }
+      .footer-banner-cell, .footer-banner-table, .mobile-stack td.footer-left, .mobile-stack td.footer-right { height:auto !important; }
+      .mobile-stack td.footer-spacer-l, .mobile-stack td.footer-spacer-r { display:none !important; width:0 !important; min-width:0 !important; height:0 !important; }
+      .mobile-stack td.footer-left { padding:28px 22px 10px !important; text-align:left !important; }
+      .mobile-stack td.footer-right { padding:0 22px 28px !important; text-align:left !important; }
     }
   </style>
 </head>
@@ -264,12 +265,18 @@
                 <![endif]-->
                 <table class="footer-banner-table" role="presentation" width="100%" height="133" cellpadding="0" cellspacing="0" border="0" style="width:100%;height:133px;">
                   <tr class="mobile-stack">
-                    <td class="footer-left" width="55%" valign="bottom" style="width:55%;vertical-align:bottom;padding:52px 10px 47px 68px;">
+                    <td class="footer-spacer-l" width="68" style="width:68px;min-width:68px;padding:0;font-size:1px;line-height:1px;mso-line-height-rule:exactly;">
+                      <div style="width:68px;height:1px;font-size:1px;line-height:1px;">&nbsp;</div>
+                    </td>
+                    <td class="footer-left" width="260" align="left" valign="bottom" style="width:260px;vertical-align:bottom;padding:52px 0 47px 0;">
                       <div style="font-family:'Roboto',Arial,Helvetica,sans-serif;font-size:14px;line-height:17px;font-weight:bold;color:#ffffff;">The next era of<br>maritime innovation</div>
                     </td>
-                    <td class="footer-right" width="45%" valign="bottom" align="right" style="width:45%;vertical-align:bottom;padding:54px 77px 47px 10px;">
+                    <td class="footer-right" width="192" align="right" valign="bottom" style="width:192px;vertical-align:bottom;padding:54px 0 47px 0;">
                       <div style="font-family:'Roboto',Arial,Helvetica,sans-serif;font-size:11px;line-height:15px;color:#eef1ff;">Visit the</div>
                       <a href="https://tmsaitechconference.com/" target="_blank" style="font-family:'Roboto',Arial,Helvetica,sans-serif;font-size:13px;line-height:17px;font-weight:normal;color:#ffffff;text-decoration:none;"><strong style="font-weight:bold;">TMS AITECH</strong> website</a>
+                    </td>
+                    <td class="footer-spacer-r" width="80" style="width:80px;min-width:80px;padding:0;font-size:1px;line-height:1px;mso-line-height-rule:exactly;">
+                      <div style="width:80px;height:1px;font-size:1px;line-height:1px;">&nbsp;</div>
                     </td>
                   </tr>
                 </table>
